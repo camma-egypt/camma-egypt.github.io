@@ -1,0 +1,19 @@
+{
+  "id": "/",
+  "name": "Camma Egypt",
+  "short_name": "كاما",
+  "description": "فروع كاما إيجيبت",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#E50014",
+  "theme_color": "#E50014",
+  "icons": [
+    {"src": "/icon-192-v2.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/icon-512-v2.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "/icon-maskable-192-v2.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable"},
+    {"src": "/icon-maskable-512-v2.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
